@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    
+    --color-cinema-red: #E11D48;
+    --color-cinema-dark: #0F172A;
+    --color-cinema-surface: #F8FAFC;
+    
+    --shadow-premium: 0 10px 30px -10px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+    --shadow-glow: 0 0 20px rgba(225, 29, 72, 0.15);
+}
+
+/* Custom CSS Scrollbar and Smooth Transitions */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-cinema-surface);
+    color: var(--color-cinema-dark);
+}
+
+.glass-nav {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
